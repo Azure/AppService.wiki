@@ -2,8 +2,8 @@ Welcome to the Azure App Service Readiness wiki! You will find links to demos, s
 
 **Demos:**
   
-Contoso Insurance - by [Cory Fowler](https://github.com/syntaxc4)
-Contoso Insurance is a sample that demonstrates the advantages of using the Azure App Service for building Modern Applications.
+`Contoso Insurance` - by [Cory Fowler](https://github.com/syntaxc4)  
+Contoso Insurance is a sample that demonstrates the advantages of using the Azure App Service for building Modern Applications.  
 https://azure-samples.github.io/ContosoInsurance/
 
 
