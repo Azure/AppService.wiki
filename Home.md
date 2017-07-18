@@ -1,13 +1,13 @@
 Welcome to the Azure App Service Readiness wiki! You will find links to demos, scripts and session content for all your presentation needs on Azure App Service.
 
-**Demos:**
+## **Demos:**
   
 `Contoso Insurance` - by [Cory Fowler](https://github.com/syntaxc4)  
 Contoso Insurance is a sample that demonstrates the advantages of using the Azure App Service for building Modern Applications.  
 https://azure-samples.github.io/ContosoInsurance/
 
 
-**Content:**
+## **Content:**
   
 App Service Overview - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Overview.pptx?st=2017-07-11T09%3A03%3A00Z&se=2027-07-13T09%3A03%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=1DajibEAL6LAFBjDlU9aIuJRp3vzwy8j%2FpSZuQh53mE%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Overview.pdf?st=2017-07-11T09%3A03%3A00Z&se=2027-07-13T09%3A03%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=5opyOtXJdZEkCTVHy4%2Bk3o646v4KCCXLrOjpgh4LLZo%3D)  
 
