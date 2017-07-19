@@ -4,7 +4,15 @@ Welcome to the Azure App Service Readiness wiki! You will find links to demos, s
   
 - [Contoso Insurance](https://azure-samples.github.io/ContosoInsurance/) - by [Cory Fowler](https://github.com/syntaxc4)  
 Contoso Insurance is a sample that demonstrates the advantages of using the Azure App Service for building Modern Applications.  
-https://azure-samples.github.io/ContosoInsurance/
+https://azure-samples.github.io/ContosoInsurance/  
+  
+- [Node Hello](https://github.com/michimune/NodeHello/blob/master/README.md) - by [Michimune Kohno](https://github.com/michimune)  
+An example application to demonstrate how to deploy a Node app from GitHub to Azure Web App on Linux using the Azure portal.  
+https://github.com/michimune/NodeHello/blob/master/README.md  
+  
+- [Sample ASP.NET Core app for App Service on Linux](https://github.com/michimune/helloaspnetcore-docker/blob/master/README.md) - by [Michimune Kohno](https://github.com/michimune)  
+An example web application to learn the following the following scenarios in App Service on Linux: Build a custom Docker image and deploy it with Azure CLI, enable CI/CD for the web app and Use SSH session from Advanced Tools (aka Kudu).
+https://github.com/michimune/helloaspnetcore-docker/blob/master/README.md  
 
 
 ## **Slides:**
