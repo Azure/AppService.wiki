@@ -13,6 +13,11 @@ https://github.com/michimune/NodeHello/blob/master/README.md
 - [Sample ASP.NET Core app for App Service on Linux](https://github.com/michimune/helloaspnetcore-docker/blob/master/README.md) - by [Michimune Kohno](https://github.com/michimune)  
 An example web application to learn the following the following scenarios in App Service on Linux: Build a custom Docker image and deploy it with Azure CLI, enable CI/CD for the web app and Use SSH session from Advanced Tools (aka Kudu).
 https://github.com/michimune/helloaspnetcore-docker/blob/master/README.md  
+  
+- [Drupal Website on Azure Web App for Linux Using Containers](https://github.com/dchapdelaine/drupal-linux-azure-webapp) - by [David Chapdelaine](https://github.com/dchapdelaine)  
+A detailed procedure and sample scripts to deploy a Drupal workload on Azure Web App for Linux using Containers.  
+https://github.com/dchapdelaine/drupal-linux-azure-webapp  
+
 
 
 ## **Slides:**
