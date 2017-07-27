@@ -28,7 +28,7 @@ https://github.com/dchapdelaine/drupal-linux-azure-webapp
   
 - Troubleshooting, when bad things happen to good apps - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/When%20bad%20things%20happen%20to%20good%20apps%20-%20Azure%20App%20Service%20Support%20Center.pptx?st=2017-07-11T09%3A03%3A00Z&se=2027-07-13T09%3A03%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=3Uu9dmbvgwPx7DUHrqEiIj5%2BkXl4urX0x5KoH1OBesY%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/When%20bad%20things%20happen%20to%20good%20apps%20-%20Azure%20App%20Service%20Support%20Center.pdf?st=2017-07-11T09%3A03%3A00Z&se=2027-07-13T09%3A03%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=jVypzCqYpw4h4YL9jj1WYWx2ORixepDJg3D5Gu%2Bv6Y4%3D)  
   
-## **Course**:   
+## **Courses**:   
 Microsoft Virtual Academy - [Deep Dive into Azure App Service: A Platform to Build Modern Applications](https://mva.microsoft.com/en-us/training-courses/deep-dive-into-azure-app-service-a-platform-to-build-modern-applications-16828?l=oPDL7JR4C_8504668937)
 
 
