@@ -22,7 +22,7 @@ https://github.com/dchapdelaine/drupal-linux-azure-webapp
 
 ## **Slides:**
   
-- App Service Overview - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Overview.pptx?st=2017-07-11T09%3A03%3A00Z&se=2027-07-13T09%3A03%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=1DajibEAL6LAFBjDlU9aIuJRp3vzwy8j%2FpSZuQh53mE%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Overview.pdf?st=2017-07-11T09%3A03%3A00Z&se=2027-07-13T09%3A03%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=5opyOtXJdZEkCTVHy4%2Bk3o646v4KCCXLrOjpgh4LLZo%3D)  
+- App Service Overview - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/Azure%20App%20Service%20Overview%20Deck.pptx?st=2017-09-14T04%3A29%3A00Z&se=2027-09-16T04%3A29%3A00Z&sp=rl&sv=2016-05-31&sr=b&sig=v46AIr2nBT209oy%2F4azItlmq%2FqfmUOJ7WvwfuXVUkfw%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/Azure%20App%20Service%20Overview%20Deck.pdf?st=2017-09-14T04%3A29%3A00Z&se=2027-09-16T04%3A29%3A00Z&sp=rl&sv=2016-05-31&sr=b&sig=Ia8UPIJU%2Bd0zS4Mnkm%2FwFPfer3vm4uzmZNDhsfG3TQ4%3D)  
 
 - App Service Environment v2 - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/ASEv2%20Overview.pptx?st=2017-07-07T10%3A11%3A00Z&se=2027-07-09T10%3A11%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=m%2FO8sNSkq4kt6Ae%2BMpG2tuJghIU3MmAvNAmonlBuiG0%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/ASEv2%20Overview.pdf?st=2017-07-07T10%3A11%3A00Z&se=2027-07-09T10%3A11%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=jZFHkAR1TWcbEkw6WIxlCXDppKUx7zRVMPxzjQw8uAk%3D)  
   
