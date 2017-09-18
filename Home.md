@@ -18,7 +18,7 @@ https://github.com/michimune/helloaspnetcore-docker/blob/master/README.md
 A detailed procedure and sample scripts to deploy a Drupal workload on Azure Web App for Linux using Containers.  
 https://github.com/dchapdelaine/drupal-linux-azure-webapp  
 
-- [Web App for Containers - Developer Finder](https://github.com/Azure-App-Service/DemoApp)
+- [Web App for Containers - Developer Finder](https://github.com/Azure-App-Service/DemoApp)  
 The Developer Finder application is a container based application that uses Azure Web App for Containers in Azure App Services. It demonstrates how to make a web application with multiple technologies and containers. There are additional steps you must perform before clicking the Deploy button. Please refer to the Developer Finder Documentation. for more details.  
 https://azure-app-service.github.io/DemoApp/
 
