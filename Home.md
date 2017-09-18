@@ -14,10 +14,13 @@ https://github.com/michimune/NodeHello/blob/master/README.md
 An example web application to learn the following the following scenarios in App Service on Linux: Build a custom Docker image and deploy it with Azure CLI, enable CI/CD for the web app and Use SSH session from Advanced Tools (aka Kudu).
 https://github.com/michimune/helloaspnetcore-docker/blob/master/README.md  
   
-- [Drupal Website on Azure Web App for Linux Using Containers](https://github.com/dchapdelaine/drupal-linux-azure-webapp) - by [David Chapdelaine](https://github.com/dchapdelaine)  
+- [Drupal Website on Azure Web App for Linux Using Containers](https://azure-app-service.github.io/DemoApp) - by [David Chapdelaine](https://github.com/dchapdelaine)  
 A detailed procedure and sample scripts to deploy a Drupal workload on Azure Web App for Linux using Containers.  
 https://github.com/dchapdelaine/drupal-linux-azure-webapp  
 
+- [Web App for Containers - Developer Finder](https://github.com/Azure-App-Service/DemoApp)
+The Developer Finder application is a container based application that uses Azure Web App for Containers in Azure App Services. It demonstrates how to make a web application with multiple technologies and containers. There are additional steps you must perform before clicking the Deploy button. Please refer to the Developer Finder Documentation. for more details.  
+https://azure-app-service.github.io/DemoApp/
 
 
 ## **Slides:**
