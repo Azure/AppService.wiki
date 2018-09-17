@@ -25,7 +25,7 @@ https://azure-app-service.github.io/DemoApp/
 
 ## **Slides:**
   
-- App Service Overview - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Overview.pptx?st=2017-09-21T04%3A55%3A00Z&se=2027-09-23T04%3A55%3A00Z&sp=rl&sv=2016-05-31&sr=b&sig=AUEaYVtsMCRvPLeVZwbNllH8wUQnqwTX7ifXFEtgLUc%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Overview.pdf?st=2017-09-21T04%3A55%3A00Z&se=2027-09-23T04%3A55%3A00Z&sp=rl&sv=2016-05-31&sr=b&sig=3iz2w%2BWAGhCGXoGaoCUpIF%2FAe5tcrYCRwOO2AJ09V8M%3D)  
+- App Service Overview - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Seller%20Deck.pptx?st=2018-09-17T11%3A13%3A00Z&se=2025-09-19T11%3A13%3A00Z&sp=rl&sv=2016-05-31&sr=b&sig=U7NdTVHCfm%2B4BQ3t3kEv9djEyNlbxvvnsD2Y31I2%2FoA%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/App%20Service%20Seller%20Deck.pdf?st=2018-09-17T11%3A13%3A00Z&se=2025-09-19T11%3A13%3A00Z&sp=rl&sv=2016-05-31&sr=b&sig=HnPp2cz2Kg%2FJz4pOJQktU%2FwIBX606BI71Vo4KTm2NuM%3D)  
 
 - App Service Environment v2 - [PPT](https://functionsreadiness.blob.core.windows.net/appservicereadiness/ASEv2%20Overview.pptx?st=2017-07-07T10%3A11%3A00Z&se=2027-07-09T10%3A11%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=m%2FO8sNSkq4kt6Ae%2BMpG2tuJghIU3MmAvNAmonlBuiG0%3D), [PDF](https://functionsreadiness.blob.core.windows.net/appservicereadiness/ASEv2%20Overview.pdf?st=2017-07-07T10%3A11%3A00Z&se=2027-07-09T10%3A11%3A00Z&sp=rl&sv=2015-12-11&sr=b&sig=jZFHkAR1TWcbEkw6WIxlCXDppKUx7zRVMPxzjQw8uAk%3D)  
   
